@@ -1,8 +1,9 @@
 {
-    "latestVersion": "1.7.2",
-    "releaseDate": "2026-09-28",
-    "downloadId": "9ed5a016-0388-4a47-b9bf-1ff1b0192b95",
+    "latestVersion": "1.7.3",
+    "releaseDate": "2026-10-09",
+    "downloadId": "7d5d238d-28c2-4ae0-a7c0-532396aca522",
     "VersionHistory": {
+        "1.7.3": "Holiday theme, bug fixes for modeler and timesheet",
         "1.7.2": "Changed customers to engagments. Fixed widgets and modeler hour control",
         "1.7.1": "Added support for new connects and increased adjustable hours per week.",
         "1.7.0": "Added support for notes, improved calculations, and fixed sync errors",
