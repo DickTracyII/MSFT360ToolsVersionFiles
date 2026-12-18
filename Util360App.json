@@ -1,8 +1,9 @@
 {
-    "latestVersion": "1.7.3",
-    "releaseDate": "2026-10-09",
-    "downloadId": "7d5d238d-28c2-4ae0-a7c0-532396aca522",
+    "latestVersion": "1.7.4",
+    "releaseDate": "2026-12-18",
+    "downloadId": "46d2d91f-29b6-419b-a4c0-212b0c7ef37e",
     "VersionHistory": {
+        "1.7.4": "Fixed soem tabs and ability to track past pto",
         "1.7.3": "Holiday theme, bug fixes for modeler and timesheet",
         "1.7.2": "Changed customers to engagments. Fixed widgets and modeler hour control",
         "1.7.1": "Added support for new connects and increased adjustable hours per week.",
